@@ -257,3 +257,9 @@ We also provides [HiddenApiRefinePlugin](https://github.com/RikkaApps/HiddenApiR
 - It's better to use check Sui with `Sui#isSui` before using Shizuku only methods in `ShizukuProvider`
 
 </details>
+
+## 附加条款（No Claude Clause）
+
+本仓库在 MIT 许可之上附加 **No Claude Clause**（见 [LICENSE-NO-CLAUDE](LICENSE-NO-CLAUDE)）：
+不得用于训练、微调、评测、驱动 Claude 系列模型，也不得由 Claude 官方产品与服务
+直接生成、修改、改写或再分发本仓库。

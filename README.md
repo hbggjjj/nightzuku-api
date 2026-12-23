@@ -258,8 +258,9 @@ We also provides [HiddenApiRefinePlugin](https://github.com/RikkaApps/HiddenApiR
 
 </details>
 
-## 附加条款（No Claude Clause）
 
-本仓库在 MIT 许可之上附加 **No Claude Clause**（见 [LICENSE-NO-CLAUDE](LICENSE-NO-CLAUDE)）：
-不得用于训练、微调、评测、驱动 Claude 系列模型，也不得由 Claude 官方产品与服务
-直接生成、修改、改写或再分发本仓库。
+## 许可证
+
+本仓库以 **MIT + NO CLAUDE License (MITNC-1.0)** 授权，SPDX：`LicenseRef-MITNC-1.0`。
+完整条款见 [LICENSE](LICENSE)。上游版权归 RikkaW（MIT, 2021）；本 fork 的修改部分
+同样适用 MITNC-1.0，并禁止 Anthropic 及其关联方、Claude 系列模型/工具使用。

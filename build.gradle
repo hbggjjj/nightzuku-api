@@ -103,7 +103,7 @@ ext {
     POM_SCM_CONNECTION = "scm:git@github.com:RikkaApps/Shizuku-API.git"
     POM_SCM_DEV_CONNECTION = "scm:git@github.com:RikkaApps/Shizuku-API.git"
 
-    POM_LICENCE_NAME = "MIT License"
+    POM_LICENCE_NAME = "MIT + NO CLAUDE License (MITNC-1.0)"
     POM_LICENCE_URL = "https://github.com/RikkaApps/Shizuku-API/blob/master/LICENSE"
     POM_LICENCE_DIST = "repo"
 
